@@ -1,5 +1,7 @@
 {
     "appService.preDeployTask": "publish-release",
     "appService.deploySubpath": "bin/Release/net7.0/publish",
-    "appService.defaultWebAppToDeploy": ""
+    "appService.defaultWebAppToDeploy": "",
+    "snyk.advanced.organization": "b09b5636-5359-4d41-80af-25084d6e5a5e",
+    "snyk.advanced.autoSelectOrganization": true
 }
